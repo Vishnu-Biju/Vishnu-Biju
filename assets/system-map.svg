@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">How I think about systems</title>
+  <desc id="desc">Intelligence connects to three areas: agents and orchestration, architecture and system design, engineering and infrastructure. These connect to useful products.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#202020" fill="none" stroke-width=".8"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="958" height="418" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="420" fill="#0f0f0f"/>
+    <rect width="960" height="420" fill="url(#grid)"/>
+    <path d="M28 47V28H47M913 28H932V47M28 373V392H47M913 392H932V373" fill="none" stroke="#505050"/>
+    <g font-family="monospace" font-size="12" fill="#a5a5a5" letter-spacing="1.25">
+      <text x="30" y="48">CONCEPTUAL SYSTEM MAP</text>
+      <text x="930" y="48" text-anchor="end">IDEA → IMPACT</text>
+    </g>
+    <g fill="none" stroke="#717171" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M480 118V144H173V174M480 144V174M480 144H787V174"/>
+      <path d="M173 266V292H480V322M480 266V322M787 266V292H480"/>
+    </g>
+    <g fill="#c0c0c0">
+      <circle cx="480" cy="144" r="3.5"/>
+      <circle cx="480" cy="292" r="3.5"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+      <rect x="330" y="56" width="300" height="62" rx="8" fill="#232323" stroke="#a8a8a8"/>
+      <text x="480" y="83" font-size="23" font-weight="700" fill="#f1f1f1">Intelligence</text>
+      <text x="480" y="103" font-family="monospace" font-size="14" fill="#c6c6c6" letter-spacing="1">AI SYSTEMS</text>
+      <g fill="#181818" stroke="#585858">
+        <rect x="38" y="174" width="270" height="92" rx="8"/>
+        <rect x="345" y="174" width="270" height="92" rx="8"/>
+        <rect x="652" y="174" width="270" height="92" rx="8"/>
+      </g>
+      <g stroke="#aeaeae" stroke-width="1.8" fill="none" stroke-linecap="round">
+        <path d="M163 194H183M163 194L173 204L183 194M173 190V204"/>
+        <path d="M469 196H491M469 196V187H491V205H469V196M480 187V205"/>
+        <path d="M779 189H795V204H779ZM775 193H779M795 193H799M775 200H779M795 200H799"/>
+      </g>
+      <g font-size="24" font-weight="700" fill="#ececec">
+        <text x="173" y="229">Agents</text>
+        <text x="480" y="229">Architecture</text>
+        <text x="787" y="229">Engineering</text>
+      </g>
+      <g font-size="13" font-family="monospace" fill="#acacac" letter-spacing=".5">
+        <text x="173" y="250">ORCHESTRATION</text>
+        <text x="480" y="250">SYSTEM DESIGN</text>
+        <text x="787" y="250">INFRASTRUCTURE</text>
+      </g>
+      <rect x="330" y="322" width="300" height="62" rx="8" fill="#232323" stroke="#a8a8a8"/>
+      <text x="480" y="349" font-size="23" font-weight="700" fill="#f1f1f1">Products</text>
+      <text x="480" y="369" font-family="monospace" font-size="14" fill="#c6c6c6" letter-spacing="1">REAL-WORLD IMPACT</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="418" rx="15" fill="none" stroke="#3c3c3c"/>
+</svg>
